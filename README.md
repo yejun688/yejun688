@@ -65,46 +65,43 @@ Sunday                   11 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TeX                      2 hrs 50 mins       ████████████████░░░░░░░░░   63.62 % 
-Other                    56 mins             █████░░░░░░░░░░░░░░░░░░░░   21.19 % 
-Python                   35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.27 % 
+TeX                      2 hrs 50 mins       ████████████████░░░░░░░░░   63.92 % 
+Other                    55 mins             █████░░░░░░░░░░░░░░░░░░░░   20.81 % 
+Python                   35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.34 % 
 SSH Config               2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.97 % 
-BibTeX                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.73 % 
+BibTeX                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
 
 🔥 Editors: 
-Codex Vscode             3 hrs 29 mins       ████████████████████░░░░░   78.18 % 
-VS Code                  57 mins             █████░░░░░░░░░░░░░░░░░░░░   21.35 % 
-Codex Exec               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
+Codex Vscode             3 hrs 29 mins       ████████████████████░░░░░   78.55 % 
+VS Code                  57 mins             █████░░░░░░░░░░░░░░░░░░░░   21.45 % 
 
 🐱‍💻 Projects: 
-rekkles                  3 hrs 31 mins       ████████████████████░░░░░   78.81 % 
-MASK                     55 mins             █████░░░░░░░░░░░░░░░░░░░░   20.72 % 
-motion-scale             1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
+rekkles                  3 hrs 31 mins       ████████████████████░░░░░   79.19 % 
+MASK                     55 mins             █████░░░░░░░░░░░░░░░░░░░░   20.81 % 
 
 💻 Operating System: 
-Mac                      4 hrs 26 mins       █████████████████████████   99.53 % 
-Linux                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
+Mac                      4 hrs 26 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 26 mins (99.5%)
+⏱ AI Coding Time: 4 hrs 25 mins (99.5%)
 
 ✍️ 1,505 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 2,233,592 Input Tokens, 232,475 Output Tokens
+🔤 2,126,197 Input Tokens, 231,647 Output Tokens
 
-💵 $120.43 Estimated AI Cost This Week
+💵 $120.20 Estimated AI Cost This Week
 
-🧠 12 AI Sessions, 51 AI Prompts
+🧠 11 AI Sessions, 51 AI Prompts
 
 GPT                      1,744 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
 📄 Detailed Prompter — average 521 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
+🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -122,7 +119,7 @@ Shell                    1 repo              ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/yejun688/yejun688/main/assets/bar_graph.png)
 
 
- Last Updated on 28/11/2026 01:33:53 UTC
+ Last Updated on 28/11/2026 23:52:22 UTC
 <!--END_SECTION:waka-->
 
 </details>
