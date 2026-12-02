@@ -26,7 +26,7 @@ I organize oral papers by topic and collect links to papers, project pages, and 
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-2%2C904%20hrs%204%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-407%20hrs%2025%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-408%20hrs%2019%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -65,46 +65,46 @@ Sunday                   11 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    2 hrs 55 mins       ███████████░░░░░░░░░░░░░░   44.78 % 
-TeX                      2 hrs 50 mins       ███████████░░░░░░░░░░░░░░   43.50 % 
-Python                   35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.08 % 
-SSH Config               7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.98 % 
-BibTeX                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.50 % 
+TeX                      2 hrs 50 mins       ████████████░░░░░░░░░░░░░   47.29 % 
+Other                    2 hrs 24 mins       ██████████░░░░░░░░░░░░░░░   39.98 % 
+Python                   35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.87 % 
+SSH Config               7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.15 % 
+BibTeX                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 % 
 
 🔥 Editors: 
-Codex Vscode             4 hrs 54 mins       ███████████████████░░░░░░   75.27 % 
-VS Code                  1 hr 36 mins        ██████░░░░░░░░░░░░░░░░░░░   24.73 % 
+Codex Vscode             4 hrs 54 mins       ████████████████████░░░░░   81.82 % 
+VS Code                  1 hr 5 mins         █████░░░░░░░░░░░░░░░░░░░░   18.18 % 
 
 🐱‍💻 Projects: 
-rekkles                  4 hrs 7 mins        ████████████████░░░░░░░░░   63.23 % 
-MASK                     55 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.17 % 
-ProMo3D                  49 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.74 % 
-SSD-GS                   29 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.65 % 
-RNG_release              8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.22 % 
+rekkles                  3 hrs 36 mins       ███████████████░░░░░░░░░░   60.02 % 
+MASK                     55 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.40 % 
+ProMo3D                  49 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.85 % 
+SSD-GS                   29 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.32 % 
+RNG_release              8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
 
 💻 Operating System: 
-Mac                      5 hrs 3 mins        ███████████████████░░░░░░   77.39 % 
-Linux                    1 hr 28 mins        ██████░░░░░░░░░░░░░░░░░░░   22.61 % 
+Mac                      4 hrs 31 mins       ███████████████████░░░░░░   75.42 % 
+Linux                    1 hr 28 mins        ██████░░░░░░░░░░░░░░░░░░░   24.58 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 21 mins (97.44%)
+⏱ AI Coding Time: 5 hrs 50 mins (97.22%)
 
 ✍️ 1,505 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 3,650,634 Input Tokens, 294,578 Output Tokens
+🔤 3,332,747 Input Tokens, 276,281 Output Tokens
 
-💵 $112.76 Estimated AI Cost This Week
+💵 $93.92 Estimated AI Cost This Week
 
-🧠 29 AI Sessions, 75 AI Prompts
+🧠 26 AI Sessions, 69 AI Prompts
 
 GPT                      1,523 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 365 characters per prompt
+📝 Concise Prompter — average 393 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -123,7 +123,7 @@ Shell                    1 repo              ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/yejun688/yejun688/main/assets/bar_graph.png)
 
 
- Last Updated on 01/12/2026 08:39:28 UTC
+ Last Updated on 02/12/2026 15:14:28 UTC
 <!--END_SECTION:waka-->
 
 </details>
