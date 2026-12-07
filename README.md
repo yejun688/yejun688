@@ -65,33 +65,33 @@ Sunday                   11 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    1 hr 28 mins        █████████████████████████   100.00 % 
+Other                    1 hr 1 min          █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Codex Vscode             1 hr 19 mins        ███████████████████████░░   90.20 % 
-VS Code                  8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.80 % 
+Codex Vscode             53 mins             █████████████████████░░░░   85.98 % 
+VS Code                  8 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.02 % 
 
 🐱‍💻 Projects: 
-ProMo3D                  49 mins             ██████████████░░░░░░░░░░░   56.34 % 
-SSD-GS                   29 mins             ████████░░░░░░░░░░░░░░░░░   33.85 % 
-RNG_release              8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.80 % 
+ProMo3D                  45 mins             ██████████████████░░░░░░░   74.00 % 
+RNG_release              8 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.02 % 
+SSD-GS                   7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.97 % 
 
 💻 Operating System: 
-Linux                    1 hr 28 mins        █████████████████████████   100.00 % 
+Linux                    1 hr 1 min          █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 19 mins (90.2%)
+⏱ AI Coding Time: 53 mins (85.98%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 1,093,532 Input Tokens, 33,771 Output Tokens
+🔤 668,817 Input Tokens, 24,806 Output Tokens
 
-💵 $17.86 Estimated AI Cost This Week
+💵 $11.33 Estimated AI Cost This Week
 
-🧠 14 AI Sessions, 18 AI Prompts
+🧠 11 AI Sessions, 7 AI Prompts
 
 GPT                      2 lines             █████████████████████████   100.00 % 
 
@@ -116,7 +116,7 @@ Shell                    1 repo              ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/yejun688/yejun688/main/assets/bar_graph.png)
 
 
- Last Updated on 06/12/2026 00:25:16 UTC
+ Last Updated on 07/12/2026 00:30:14 UTC
 <!--END_SECTION:waka-->
 
 </details>
