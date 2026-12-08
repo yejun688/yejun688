@@ -65,41 +65,22 @@ Sunday                   11 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    1 hr 1 min          █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Codex Vscode             53 mins             █████████████████████░░░░   85.98 % 
-VS Code                  8 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.02 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-ProMo3D                  45 mins             ██████████████████░░░░░░░   74.00 % 
-RNG_release              8 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.02 % 
-SSD-GS                   7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.97 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Linux                    1 hr 1 min          █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 53 mins (85.98%)
-
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
-
-🔤 668,817 Input Tokens, 24,806 Output Tokens
-
-💵 $11.33 Estimated AI Cost This Week
-
-🧠 11 AI Sessions, 7 AI Prompts
-
-GPT                      2 lines             █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 32 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
@@ -116,7 +97,7 @@ Shell                    1 repo              ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/yejun688/yejun688/main/assets/bar_graph.png)
 
 
- Last Updated on 07/12/2026 00:30:14 UTC
+ Last Updated on 08/12/2026 06:11:48 UTC
 <!--END_SECTION:waka-->
 
 </details>
