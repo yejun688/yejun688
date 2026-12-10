@@ -65,22 +65,44 @@ Sunday                   11 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Python                   2 hrs 25 mins       ████████████████░░░░░░░░░   62.54 % 
+Text                     53 mins             ██████░░░░░░░░░░░░░░░░░░░   23.08 % 
+JSON                     24 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.38 % 
+Other                    4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.10 % 
+TeX                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+VS Code                  3 hrs 53 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+组会PPT                    3 hrs 29 mins       ██████████████████████░░░   89.89 % 
+rekkles                  23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.96 % 
+Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Mac                      3 hrs 53 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 3 hrs 53 mins (100.0%)
+
+✍️ 789 lines written by AI, 0 lines written by hand (100.0% AI-written)
+
+🔤 7,191,936 Input Tokens, 322,423 Output Tokens
+
+💵 $158.09 Estimated AI Cost This Week
+
+🧠 80 AI Sessions, 69 AI Prompts
+
+GPT                      792 lines           █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📝 Concise Prompter — average 258 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -97,7 +119,7 @@ Shell                    1 repo              ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/yejun688/yejun688/main/assets/bar_graph.png)
 
 
- Last Updated on 09/12/2026 03:51:41 UTC
+ Last Updated on 10/12/2026 07:49:00 UTC
 <!--END_SECTION:waka-->
 
 </details>
