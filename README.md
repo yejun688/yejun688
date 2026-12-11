@@ -24,9 +24,9 @@ I organize oral papers by topic and collect links to papers, project pages, and 
 <summary>Coding activity · updated daily</summary>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C904%20hrs%204%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C904%20hrs%2033%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-408%20hrs%2019%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-408%20hrs%2047%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -65,42 +65,42 @@ Sunday                   11 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   2 hrs 25 mins       ████████████████░░░░░░░░░   62.54 % 
-Text                     53 mins             ██████░░░░░░░░░░░░░░░░░░░   23.08 % 
-JSON                     24 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.38 % 
-Other                    4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.10 % 
-TeX                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
+Python                   1 hr 46 mins        ████████████░░░░░░░░░░░░░   48.10 % 
+Text                     53 mins             ██████░░░░░░░░░░░░░░░░░░░   24.29 % 
+SSH Config               27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.33 % 
+JSON                     19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.73 % 
+Other                    10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 53 mins       █████████████████████████   100.00 % 
+VS Code                  3 hrs 41 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-组会PPT                    3 hrs 29 mins       ██████████████████████░░░   89.89 % 
-rekkles                  23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.96 % 
-Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+组会PPT                    2 hrs 57 mins       ████████████████████░░░░░   80.04 % 
+rekkles                  43 mins             █████░░░░░░░░░░░░░░░░░░░░   19.80 % 
+Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 
 💻 Operating System: 
-Mac                      3 hrs 53 mins       █████████████████████████   100.00 % 
+Mac                      3 hrs 41 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 53 mins (100.0%)
+⏱ AI Coding Time: 3 hrs 37 mins (98.06%)
 
 ✍️ 789 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 7,191,936 Input Tokens, 322,423 Output Tokens
+🔤 5,286,821 Input Tokens, 233,883 Output Tokens
 
-💵 $158.09 Estimated AI Cost This Week
+💵 $112.56 Estimated AI Cost This Week
 
-🧠 80 AI Sessions, 69 AI Prompts
+🧠 69 AI Sessions, 63 AI Prompts
 
 GPT                      792 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 258 characters per prompt
+📝 Concise Prompter — average 263 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -119,7 +119,7 @@ Shell                    1 repo              ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/yejun688/yejun688/main/assets/bar_graph.png)
 
 
- Last Updated on 10/12/2026 07:49:00 UTC
+ Last Updated on 11/12/2026 09:20:56 UTC
 <!--END_SECTION:waka-->
 
 </details>
