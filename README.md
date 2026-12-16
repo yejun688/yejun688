@@ -65,42 +65,41 @@ Sunday                   11 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Text                     53 mins             █████████░░░░░░░░░░░░░░░░   34.25 % 
-Python                   45 mins             ███████░░░░░░░░░░░░░░░░░░   28.78 % 
-SSH Config               27 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.39 % 
-JSON                     19 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.31 % 
-Other                    6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.45 % 
+SSH Config               27 mins             ███████████░░░░░░░░░░░░░░   43.58 % 
+Text                     22 mins             █████████░░░░░░░░░░░░░░░░   36.08 % 
+Other                    6 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.15 % 
+TeX                      3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.90 % 
+Python                   2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.28 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 37 mins       █████████████████████████   100.00 % 
+VS Code                  1 hr 2 mins         █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-组会PPT                    2 hrs 3 mins        ████████████████████░░░░░   78.73 % 
-rekkles                  33 mins             █████░░░░░░░░░░░░░░░░░░░░   21.05 % 
-Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
+rekkles                  33 mins             █████████████░░░░░░░░░░░░   52.77 % 
+组会PPT                    29 mins             ████████████░░░░░░░░░░░░░   47.23 % 
 
 💻 Operating System: 
-Mac                      2 hrs 37 mins       █████████████████████████   100.00 % 
+Mac                      1 hr 2 mins         █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 32 mins (97.26%)
+⏱ AI Coding Time: 58 mins (93.14%)
 
-✍️ 115 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 18 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 2,990,622 Input Tokens, 164,991 Output Tokens
+🔤 883,784 Input Tokens, 29,693 Output Tokens
 
-💵 $81.21 Estimated AI Cost This Week
+💵 $41.74 Estimated AI Cost This Week
 
-🧠 43 AI Sessions, 39 AI Prompts
+🧠 6 AI Sessions, 8 AI Prompts
 
-GPT                      115 lines           █████████████████████████   100.00 % 
+GPT                      60 lines            █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 273 characters per prompt
+📝 Concise Prompter — average 325 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -119,7 +118,7 @@ Shell                    1 repo              ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/yejun688/yejun688/main/assets/bar_graph.png)
 
 
- Last Updated on 15/12/2026 14:17:09 UTC
+ Last Updated on 16/12/2026 08:45:52 UTC
 <!--END_SECTION:waka-->
 
 </details>
