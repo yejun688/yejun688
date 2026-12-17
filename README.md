@@ -31,7 +31,7 @@ I organize oral papers by topic and collect links to papers, project pages, and 
 **🐱 My GitHub Data** 
 
  > 
-> 🏆 32 Contributions in the Year 2026
+> 🏆 34 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -41,21 +41,21 @@ I organize oral papers by topic and collect links to papers, project pages, and 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                14 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.61 % 
-🌆 Daytime                57 commits          ████████░░░░░░░░░░░░░░░░░   30.98 % 
-🌃 Evening                73 commits          ██████████░░░░░░░░░░░░░░░   39.67 % 
-🌙 Night                  40 commits          █████░░░░░░░░░░░░░░░░░░░░   21.74 % 
+🌞 Morning                14 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.53 % 
+🌆 Daytime                57 commits          ████████░░░░░░░░░░░░░░░░░   30.65 % 
+🌃 Evening                75 commits          ██████████░░░░░░░░░░░░░░░   40.32 % 
+🌙 Night                  40 commits          █████░░░░░░░░░░░░░░░░░░░░   21.51 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   33 commits          ████░░░░░░░░░░░░░░░░░░░░░   17.93 % 
-Tuesday                  23 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
-Wednesday                29 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.76 % 
-Thursday                 24 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.04 % 
-Friday                   43 commits          ██████░░░░░░░░░░░░░░░░░░░   23.37 % 
-Saturday                 21 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.41 % 
-Sunday                   11 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.98 % 
+Monday                   33 commits          ████░░░░░░░░░░░░░░░░░░░░░   17.74 % 
+Tuesday                  23 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
+Wednesday                29 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.59 % 
+Thursday                 26 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.98 % 
+Friday                   43 commits          ██████░░░░░░░░░░░░░░░░░░░   23.12 % 
+Saturday                 21 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.29 % 
+Sunday                   11 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.91 % 
 ```
 
 
@@ -65,40 +65,22 @@ Sunday                   11 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-SSH Config               27 mins             ████████████████████░░░░░   79.62 % 
-Other                    6 mins              █████░░░░░░░░░░░░░░░░░░░░   20.38 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-VS Code                  34 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-rekkles                  27 mins             ████████████████████░░░░░   79.62 % 
-组会PPT                    6 mins              █████░░░░░░░░░░░░░░░░░░░░   20.38 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Mac                      34 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 30 mins (87.47%)
-
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
-
-🔤 53,379 Input Tokens, 522 Output Tokens
-
-💵 $33.43 Estimated AI Cost This Week
-
-🧠 2 AI Sessions, 2 AI Prompts
-
-GPT                      42 lines            █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 168 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
@@ -115,7 +97,7 @@ Shell                    1 repo              ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/yejun688/yejun688/main/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 00:29:43 UTC
+ Last Updated on 17/12/2026 22:22:31 UTC
 <!--END_SECTION:waka-->
 
 </details>
