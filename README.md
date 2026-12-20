@@ -86,8 +86,8 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in Python** 
 
 ```text
-Python                   13 repos            ███████████████████████░░   92.86 % 
-Shell                    1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
+Python                   12 repos            ███████████████████████░░   92.31 % 
+Shell                    1 repo              ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
 ```
 
 
@@ -97,7 +97,7 @@ Shell                    1 repo              ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/yejun688/yejun688/main/assets/bar_graph.png)
 
 
- Last Updated on 19/12/2026 21:35:08 UTC
+ Last Updated on 20/12/2026 21:51:09 UTC
 <!--END_SECTION:waka-->
 
 </details>
