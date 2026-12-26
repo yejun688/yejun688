@@ -65,22 +65,43 @@ Sunday                   11 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+TeX                      3 hrs 33 mins       ███████████████████░░░░░░   77.33 % 
+Other                    1 hr 1 min          ██████░░░░░░░░░░░░░░░░░░░   22.41 % 
+Python                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+VS Code                  4 hrs 36 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+rekkles                  3 hrs 34 mins       ███████████████████░░░░░░   77.71 % 
+学位论文PPT                  51 mins             █████░░░░░░░░░░░░░░░░░░░░   18.75 % 
+组会PPT                    8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.15 % 
+TVCG_1                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Mac                      4 hrs 36 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 4 hrs 34 mins (99.62%)
+
+✍️ 0 lines written by AI, 68 lines written by hand (0.0% AI-written)
+
+🔤 3,751,527 Input Tokens, 185,897 Output Tokens
+
+💵 $50.04 Estimated AI Cost This Week
+
+🧠 11 AI Sessions, 61 AI Prompts
+
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 187 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -97,7 +118,7 @@ Shell                    1 repo              ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/yejun688/yejun688/main/assets/bar_graph.png)
 
 
- Last Updated on 25/12/2026 23:08:12 UTC
+ Last Updated on 26/12/2026 22:15:15 UTC
 <!--END_SECTION:waka-->
 
 </details>
