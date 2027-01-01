@@ -31,7 +31,7 @@ I organize oral papers by topic and collect links to papers, project pages, and 
 **🐱 My GitHub Data** 
 
  > 
-> 🏆 34 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -65,16 +65,16 @@ Sunday                   11 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    2 hrs 3 mins        ███████████████████████░░   92.84 % 
-Python                   9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.16 % 
+Other                    2 hrs 2 mins        ███████████████████████░░   92.82 % 
+Python                   9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.18 % 
 
 🔥 Editors: 
 VS Code                  2 hrs 12 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-rekkles                  1 hr 3 mins         ████████████░░░░░░░░░░░░░   47.81 % 
-学位论文PPT                  40 mins             ████████░░░░░░░░░░░░░░░░░   30.48 % 
-TVCG_1                   28 mins             █████░░░░░░░░░░░░░░░░░░░░   21.71 % 
+rekkles                  1 hr 3 mins         ████████████░░░░░░░░░░░░░   47.98 % 
+学位论文PPT                  40 mins             ████████░░░░░░░░░░░░░░░░░   30.23 % 
+TVCG_1                   28 mins             █████░░░░░░░░░░░░░░░░░░░░   21.79 % 
 
 💻 Operating System: 
 Mac                      2 hrs 12 mins       █████████████████████████   100.00 % 
@@ -87,17 +87,17 @@ Mac                      2 hrs 12 mins       ███████████�
 
 ✍️ 0 lines written by AI, 68 lines written by hand (0.0% AI-written)
 
-🔤 1,254,780 Input Tokens, 124,414 Output Tokens
+🔤 1,148,189 Input Tokens, 124,301 Output Tokens
 
-💵 $36.43 Estimated AI Cost This Week
+💵 $36.22 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 23 AI Prompts
+🧠 7 AI Sessions, 22 AI Prompts
 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 109 characters per prompt
+📝 Concise Prompter — average 111 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
@@ -116,7 +116,7 @@ Shell                    1 repo              ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/yejun688/yejun688/main/assets/bar_graph.png)
 
 
- Last Updated on 31/12/2026 23:49:21 UTC
+ Last Updated on 01/01/2027 23:57:46 UTC
 <!--END_SECTION:waka-->
 
 </details>
